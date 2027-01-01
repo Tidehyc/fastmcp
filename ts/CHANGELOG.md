@@ -1,5 +1,11 @@
 # @prefecthq/fastmcp-ts
 
+## 1.22.1
+
+### Patch Changes
+
+- 6612963: Update the task runner used by `fastmcp install` to Listr2 11.
+
 ## 1.22.0
 
 **OpenAPI migration.** Read YAML, XML types ending in `+xml`, JavaScript and NDJSON resource bodies from `.text` instead of base64-decoding `.blob`. SVG and bodies that cannot be decoded still use `.blob`.
